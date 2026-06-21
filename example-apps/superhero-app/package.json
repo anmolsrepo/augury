@@ -8,7 +8,7 @@
   },
   "devDependencies": {},
   "dependencies": {
-    "@angular/common": "2.0.0",
+    "@angular/common": "20.3.25",
     "@angular/compiler": "2.0.0",
     "@angular/core": "2.0.0",
     "@angular/forms": "2.0.0",
